@@ -42,12 +42,12 @@ Other columns (заказ, адрес, дата, направления вкус
 
 Do this before the jar-name lookup. Read the ten bowl cells from left to right: brand 1, flavor 1, brand 2, flavor 2, brand 3, flavor 3, brand 4, flavor 4, brand 5, flavor 5.
 
-Instruction text is not a brand. It is the form sentence in a brand cell, usually «Название Бренда копируй с банки, не переводи и не изменяй…». Drop that cell.
+Instruction text is not a brand. It is the form sentence in a brand cell, usually «Название Бренда копируй с банки, не переводи и не изменяй…». Drop that cell. The repair still runs when no cell is an instruction.
 
-The remaining non-empty cells are the answers, still in that left-to-right order.
+Walk the remaining non-empty cells from left to right.
 
-- **Shifted.** The first remaining cell is only a brand (`Догма`, `Blackburn`, `Sebero black`). The next cell is its flavor, then the next brand, and so on. `Догма` | `Башкирский мед` | `Sebero` | `Moloko` becomes Догма / Башкирский мёд and SEBERO / Moloko.
-- **Glued.** The first remaining cell starts with a brand and the rest of that same cell is the flavor. Every remaining cell is one ingredient. `Blackburn Feijoa jam` | `NAШ кокос` becomes BlackBurn / Feijoa Jam and NAШ / Кокос. Short marks count as brands: `DS` is DARKSIDE, `BB` is BlackBurn.
+- **Glued, with or without the instruction.** A cell that starts with a brand and continues with the flavor is one whole ingredient. This includes brand 1 when it is `Blackburn Feijoa jam` and the flavor cell is empty or is the next ingredient. `Blackburn Feijoa jam` | `NAШ кокос` becomes BlackBurn / Feijoa Jam and NAШ / Кокос. Short marks count as brands: `DS` is DARKSIDE, `BB` is BlackBurn.
+- **Shifted.** A cell that is only a brand (`Догма`, `Blackburn`, `Sebero black`) takes the next cell as its flavor, then the next brand, and so on. `Догма` | `Башкирский мед` | `Sebero` | `Moloko` becomes Догма / Башкирский мёд and SEBERO / Moloko. A bare brand followed by a bare flavor is already in the right columns; only the spelling changes.
 
 Write the pairs back into brand 1 / flavor 1, then brand 2 / flavor 2, and clear every bowl cell that no longer holds an ingredient. Then apply the jar spelling.
 
