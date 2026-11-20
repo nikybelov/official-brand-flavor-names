@@ -2,9 +2,12 @@
 name: official-brand-flavor-names
 description: >-
   Corrects hookah tobacco brand and flavor names in research Excel files to
-  official manufacturer jar names. Use when the user asks to fix бренды/ароматы,
-  сверить названия с официальными сайтами, канонизировать вкусы в опросном
-  листе, or produce a new xlsx with official names.
+  official manufacturer jar names. Also repairs bowl cells when the brand
+  column contains the form instruction, or when brand and flavor were typed
+  into one cell or shifted into the next column. Use when the user asks to fix
+  бренды/ароматы, сверить названия с официальными сайтами, канонизировать вкусы
+  в опросном листе, разнести склеенные ингредиенты по колонкам, or produce a
+  new xlsx with official names.
 ---
 
 # Official brand and flavor names
@@ -28,12 +31,29 @@ Other columns (заказ, адрес, дата, направления вкус
 ## Workflow
 
 1. Inspect sheets, headers, unique brand/flavor pairs.
-2. Map each pair to the manufacturer jar name. Prefer official sites / brand channels, then distributor catalogs that copy the jar title.
-3. If the brand cell is survey **instruction text** («копируй с банки…»), replace it with the real brand of that flavor (e.g. Pool → Хулиган).
+2. Repair glued and shifted bowl cells before any jar lookup. See below.
+3. Map each pair to the manufacturer jar name. Prefer official sites / brand channels, then distributor catalogs that copy the jar title.
 4. If the typed brand is wrong for that flavor (JENT + Greenwich → Spectrum Greenwich), fix the **brand**.
 5. Do not invent a flavor. If several official SKUs exist, pick the **mono / exact name**, not a mix that adds extra notes (`Манго` → `Кубики манго`, not `Манго-лайм`).
 6. Save a new file next to the source. Highlight changed cells. Add sheet `Правки` (row, column, было, стало, основание).
 7. Tell the user the output path and remaining guesses, if any.
+
+## Glued and shifted cells
+
+Do this before the jar-name lookup. Read the ten bowl cells from left to right: brand 1, flavor 1, brand 2, flavor 2, brand 3, flavor 3, brand 4, flavor 4, brand 5, flavor 5.
+
+Instruction text is not a brand. It is the form sentence in a brand cell, usually «Название Бренда копируй с банки, не переводи и не изменяй…». Drop that cell.
+
+The remaining non-empty cells are the answers, still in that left-to-right order.
+
+- **Shifted.** The first remaining cell is only a brand (`Догма`, `Blackburn`, `Sebero black`). The next cell is its flavor, then the next brand, and so on. `Догма` | `Башкирский мед` | `Sebero` | `Moloko` becomes Догма / Башкирский мёд and SEBERO / Moloko.
+- **Glued.** The first remaining cell starts with a brand and the rest of that same cell is the flavor. Every remaining cell is one ingredient. `Blackburn Feijoa jam` | `NAШ кокос` becomes BlackBurn / Feijoa Jam and NAШ / Кокос. Short marks count as brands: `DS` is DARKSIDE, `BB` is BlackBurn.
+
+Write the pairs back into brand 1 / flavor 1, then brand 2 / flavor 2, and clear every bowl cell that no longer holds an ingredient. Then apply the jar spelling.
+
+A later row that only answers «Знаете ли вы какие вкусы и бренды сейчас в вашей чаше» is the guest's recall. Leave it, and leave «Назовите бренды, которые вы знаете» and «Три любимых бренда табака».
+
+If a cell is neither a bare brand nor a brand plus a flavor, do not guess the split. Leave that row and say so.
 
 ## Output file
 
