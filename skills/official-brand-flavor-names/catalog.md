@@ -1,6 +1,6 @@
 # Flavor catalog
 
-Card titles from Hookah Portal, collected 2026-11-06. One section per brand, one subsection per line, one bullet per flavor name on the card.
+Card titles from Hookah Portal, collected 2026-11-06, plus releases named by the makers and their channels through 2026-11-30. One section per brand, one subsection per line, one bullet per flavor name on the card.
 
 Brands with no portal cards are appended from shop cards on the same date: JustFreid item names, Cloudtaste titles for Frigate, Legal Joy, Neon Leaf, Zenith, Jibiar, Zomo, Sultan, Rell Blend, and Split, and the brand or shop pages named in the Blansh, Kvist, Buta, Swag, and Mr. Brew sections. Frigate is доха. Rell Blend and Split are tea-leaf mixes.
 
@@ -232,6 +232,8 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Cosmos
 - Polar Cream
 - Green Beam
+- Green Beam 2.0
+- Pink Me
 - Astro Tea
 - Red Alert
 - Space Jam
@@ -701,7 +703,7 @@ SABOTAGE на банке — отдельный бренд, даже если в
 
 ## СЕВЕРНЫЙ
 
-Карточка пишет Северный. На банке СЕВЕРНЫЙ.
+Карточка пишет Северный. На банке СЕВЕРНЫЙ. В ноябре 2026 в Professional для рынка Беларуси вышли Персиковая кола, Тропический йогурт, Экзотический смузи и Ягодный смузи.
 
 ### Северный
 
@@ -843,6 +845,10 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Фиолетовый
 - Зеленый Скитлз
 - Ананасовый Сок
+- Персиковая кола
+- Тропический йогурт
+- Экзотический смузи
+- Ягодный смузи
 
 ## SEBERO
 
@@ -967,6 +973,9 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Strawberry-Guava
 - Kiwi
 - Vanilla
+- Грейпфрутовый тоник
+- Лавандовый тоник
+- Ягодный тоник
 - Corn
 - Lemon Waffle
 - Mint
@@ -1233,6 +1242,9 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Сакура
 - Китайская груша
 - Двойной арбуз
+- Виноградная газировка
+- Томат маринованный
+- Побитый огурец
 
 ## DEUS
 
@@ -1463,6 +1475,9 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Havana 29°
 - Summer 1919
 - Rum Riot
+- Барбарисовое шампанское
+- Гранатовое вино
+- Розовый джин
 
 ### Jent CLASSIC LINE
 
