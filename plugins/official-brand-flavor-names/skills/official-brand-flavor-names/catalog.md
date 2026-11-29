@@ -98,6 +98,9 @@ How to use with [SKILL.md](SKILL.md) and [names.md](names.md):
 - Red Kiwi
 - Pineapple Yogurt
 - Bubblegum
+- Bubblepop
+- Bubblecore
+- Bubblechew
 - Skittles
 - Pomelo
 - Strawberry Coconut
@@ -683,6 +686,7 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Арбуз Ёлка
 - Ирга
 - Зеленый Крыжовник
+- Лимон
 
 ### Сарма 360 Лёгкая
 
@@ -700,6 +704,10 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Желтый Арбуз
 - Киндер Шоколад
 - Лимон-Лайм
+
+### Сарма 360 Крепкая
+
+- Манго
 
 ## СЕВЕРНЫЙ
 
@@ -1196,6 +1204,12 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - OG Клуб
 - Ogo!
 - Pink
+
+### Зомби
+
+- Кислый мандарин
+- Кислая фейхоа
+- Кислый киви
 
 ## Догма
 
@@ -1997,6 +2011,9 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Baked Apples
 - Canada Dry
 - Green Shake
+- Черри Джус 2.0
+- Смородина с куста
+- Ягодный сгроппино
 
 ### Duft All-In
 
@@ -3637,6 +3654,8 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Cherry Juice
 - Evergreen
 - Pineapple Kiwi
+- Nectarine
+- Grassberry
 
 ## Brusko
 
@@ -4301,6 +4320,12 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Juicy Pineapple
 - Old Cosmopolitan
 
+### Siberia Edition
+
+- Академ
+- Каракан
+- Шарап
+
 ## Peter Ralf
 
 ### Peter Ralf
@@ -4868,6 +4893,12 @@ Shop cards, JustFreid, 2026-11-06. Lines are Полегче and Покрепче
 - Замша
 - Мускус
 - Роза 250 Limited Edition
+- Шафран
+
+### No Aroma
+
+- Burley B2
+- Burley C1
 
 ## Morpheus
 
