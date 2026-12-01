@@ -1,6 +1,6 @@
 # Flavor catalog
 
-Card titles from Hookah Portal, collected 2026-11-06, plus releases named by the makers and their channels through 2026-11-30. One section per brand, one subsection per line, one bullet per flavor name on the card.
+Card titles from Hookah Portal, collected 2026-11-06, plus releases named by the makers and their channels through 2026-12-01. One section per brand, one subsection per line, one bullet per flavor name on the card.
 
 Brands with no portal cards are appended from shop cards on the same date: JustFreid item names, Cloudtaste titles for Frigate, Legal Joy, Neon Leaf, Zenith, Jibiar, Zomo, Sultan, Rell Blend, and Split, and the brand or shop pages named in the Blansh, Kvist, Buta, Swag, and Mr. Brew sections. Frigate is доха. Rell Blend and Split are tea-leaf mixes.
 
@@ -97,7 +97,7 @@ How to use with [SKILL.md](SKILL.md) and [names.md](names.md):
 - Red Energy
 - Red Kiwi
 - Pineapple Yogurt
-- Bubblegum
+- Дынная жвачка
 - Bubblepop
 - Bubblecore
 - Bubblechew
@@ -388,6 +388,8 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Expertmint
 - Strawberry
 - Kashmir Peach
+- Pomegranate Juice
+- Irga
 
 ## MUSTHAVE
 
@@ -3656,6 +3658,36 @@ SABOTAGE на банке — отдельный бренд, даже если в
 - Pineapple Kiwi
 - Nectarine
 - Grassberry
+
+## Blur
+
+Названия из анонса 23 вкусов, 2026-11-18.
+
+### Blur
+
+- Лесная земляника
+- Арбуз
+- Чёрная смородина
+- Садовая клубника
+- Сладкая кукуруза
+- Сочная морковь
+- Апельсин
+- Кислый ананас
+- Груша-дюшес
+- Банан
+- Голубая малина
+- Нектарин
+- Брауни
+- Облепиха
+- Вишня - роза
+- Беллини
+- Огуречный мохито
+- Санрайз
+- Земляника - Бергамот
+- Лимон - Лайм
+- Тархун - Киви - Груша
+- Фиолетовый лимонад
+- Чай со смородиной
 
 ## Brusko
 

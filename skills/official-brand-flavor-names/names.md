@@ -27,6 +27,7 @@ Use with [SKILL.md](SKILL.md). Key = official brand after spelling fix + typed f
 | Красный киви | Red Kiwi |
 | Сочная папайя | Papaya v Obed |
 | Байкал | Siberian Soda |
+| Bubblegum / Дынная жвачка | Дынная жвачка |
 
 ## DARKSIDE
 
